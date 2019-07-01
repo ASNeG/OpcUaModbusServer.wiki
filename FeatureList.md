@@ -32,7 +32,7 @@ This document describes the features planned for each release
 
 ##  ModBus Client - OPC UA Server
 
-The mapping ModBus data into OPC UA Information Model must have 3 hierarchy levels:
+The mapping ModBus data into OPC UA Information Model must have three hierarchy levels:
 
 * TCP\IP Channel
 * ModBus Device
@@ -40,13 +40,13 @@ The mapping ModBus data into OPC UA Information Model must have 3 hierarchy leve
 
 ### TCP\IP Channel
 
-TCP\IP Channel represents TCP\IP transport layer and must have the following settings:
+TCP\IP Channel represents the TCP\IP transport layer and must have the following settings:
 
 * IP address
 * Port
 * Enable
 
-Also the channel must provide diagnostic variables:
+Also, the channel must provide diagnostic variables:
 
 * Enable
 * Available
@@ -61,7 +61,19 @@ ModBus Device represents the data source and must have the following settings:
 * Byte Swapping (ABCD, BADC, etc)
 * Enable
 
+Diagnostics:
+
+* Enable
+* Available
+
 ### ModBus Map
+
+ModBus Map is a group of ModBus registers or coils that are read or written in one ModBus request. It must have
+the following settings:
+
+* Scan rate
+* Start address
+* List of Nodes with types that are mapped ModBus data.
 
 ## OPC UA Server - ModBus Server
 
