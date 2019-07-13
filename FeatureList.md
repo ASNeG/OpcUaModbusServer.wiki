@@ -4,6 +4,7 @@ This document describes the features planned for each release
 
 ## Base System
 * The OPC UA ModBus Server is based on the OpcUaServer version 4
+* Support Windows and Linux
 * Supports Modbus TCP\IP
 * Supports the following primitive data types:
     * Bool
