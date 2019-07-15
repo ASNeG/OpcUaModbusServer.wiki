@@ -1,4 +1,4 @@
-**Upload Modbus Slave configuration**
+**Upload Modbus Slave configuration (Simple Data)**
 
 XML - Configuration: [Modbus Slave Config](https://github.com/ASNeG/OpcUaModbusServer/blob/master/doc/ua/ModbusSlave.xml)
 
