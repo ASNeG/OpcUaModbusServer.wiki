@@ -3,8 +3,11 @@
 XML - Configuration: [Modbus Slave Config](https://github.com/ASNeG/OpcUaModbusServer/blob/master/doc/ua/ModbusSlave.xml)
 
 *  Upload Slave Configuration 
+
 ![](https://github.com/ASNeG/OpcUaModbusServer/blob/master/doc/ua/UploadSlaveConfiguration.png)
-*  Show Modbus Slave Configuration 
+
+*  Show Modbus Slave Configuration after Upload 
+
 ![](https://github.com/ASNeG/OpcUaModbusServer/blob/master/doc/ua/ShowModel.png)
 
 
