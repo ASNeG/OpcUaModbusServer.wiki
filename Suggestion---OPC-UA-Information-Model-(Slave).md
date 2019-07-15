@@ -2,7 +2,7 @@
 
 XML - Configuration: [Modbus Slave Config](https://github.com/ASNeG/OpcUaModbusServer/blob/master/doc/ua/ModbusSlave.xml)
 
-*  Upload Slave Configuration 
+*  Upload XML Slave Configuration (Use OPC UA Upload function)
 
 ![](https://github.com/ASNeG/OpcUaModbusServer/blob/master/doc/ua/UploadSlaveConfiguration.png)
 
