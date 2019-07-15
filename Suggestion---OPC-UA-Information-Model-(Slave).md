@@ -8,7 +8,7 @@ XML - Configuration: [Modbus Slave Config](https://github.com/ASNeG/OpcUaModbusS
 ![](https://github.com/ASNeG/OpcUaModbusServer/blob/master/doc/ua/ShowModel.png)
 
 
-** Object Types **
+**Object Types**
 
 
-** Variable Types **
+**Variable Types**
