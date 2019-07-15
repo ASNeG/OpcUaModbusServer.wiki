@@ -6,7 +6,7 @@ XML - Configuration: [Modbus Slave Config](https://github.com/ASNeG/OpcUaModbusS
 
 ![](https://github.com/ASNeG/OpcUaModbusServer/blob/master/doc/ua/UploadSlaveConfiguration.png)
 
-*  Show Modbus Slave Configuration after Upload 
+*  Show Modbus Slave Configuration and Modbus Data after Upload 
 
 ![](https://github.com/ASNeG/OpcUaModbusServer/blob/master/doc/ua/ShowModel.png)
 
